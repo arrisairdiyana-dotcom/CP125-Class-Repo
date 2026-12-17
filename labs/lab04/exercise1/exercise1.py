@@ -1,6 +1,6 @@
 # Lab 04 Exercise 1: Above the Class Average
 def count_above_average(marks):
-    
+
     if len(marks) == 0:
         return 0
     
@@ -9,7 +9,7 @@ def count_above_average(marks):
     counter = 0
 
     for item in marks:
-        if marks > average :
+        if item > average :
             counter +=1 
 
     return counter
